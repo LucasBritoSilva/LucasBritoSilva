@@ -35,77 +35,148 @@ Acredito que a evolução acontece um passo de cada vez: aprender, experimentar,
 
 <div align="center">
 
-**Linguagens de programação e desenvolvimento web**
+<strong>Linguagens de programação e desenvolvimento web</strong>
+<p>Python · C++ · HTML · CSS</p>
 
-<img src="https://skillicons.dev/icons?i=python,cpp,html,css&theme=dark" />
-
-<br><br>
-
-**Banco de dados**
-
-<img src="https://skillicons.dev/icons?i=postgres&theme=dark" />
+<img
+  src="https://skillicons.dev/icons?i=python,cpp,html,css&theme=dark"
+  alt="Python, C++, HTML e CSS"
+/>
 
 <br><br>
 
-**Backend & APIs**
+<strong>Banco de dados</strong>
+<p>PostgreSQL</p>
 
-<img src="https://skillicons.dev/icons?i=fastapi,postman&theme=dark" />
-
-<br><br>
-
-**Versionamento**
-
-<img src="https://skillicons.dev/icons?i=git,github&theme=dark" />
+<img
+  src="https://skillicons.dev/icons?i=postgres&theme=dark"
+  alt="PostgreSQL"
+/>
 
 <br><br>
 
-**Agentes & Modelos de Inteligência Artificial**
+<strong>Backend & APIs</strong>
+<p>FastAPI · Postman</p>
 
-<img src="https://img.shields.io/badge/Claude-0D0D0D?style=for-the-badge&logo=anthropic&logoColor=D97757" height="48" />
-<img src="https://img.shields.io/badge/ChatGPT-0D0D0D?style=for-the-badge&logo=openai&logoColor=FFFFFF" height="48" />
-
-<br><br>
-
-**Agentes de desenvolvimento com IA**
-
-<img src="https://img.shields.io/badge/Claude_Code-0D0D0D?style=for-the-badge&logo=anthropic&logoColor=D97757" height="48" />
-<img src="https://img.shields.io/badge/Codex-0D0D0D?style=for-the-badge&logo=openai&logoColor=FFFFFF" height="48" />
+<img
+  src="https://skillicons.dev/icons?i=fastapi,postman&theme=dark"
+  alt="FastAPI e Postman"
+/>
 
 <br><br>
 
-**Frameworks & Desenvolvimento com IA**
+<strong>Versionamento</strong>
+<p>Git · GitHub</p>
 
-<img src="https://img.shields.io/badge/LangChain-0D0D0D?style=for-the-badge&logo=langchain&logoColor=1C8D73" />
-<img src="https://img.shields.io/badge/FastAPI-0D0D0D?style=for-the-badge&logo=fastapi&logoColor=009688" />
-
-<br><br>
-
-**Automação & Integração**
-
-<img src="https://img.shields.io/badge/n8n-0D0D0D?style=for-the-badge&logo=n8n&logoColor=EA4B71" />
+<img
+  src="https://skillicons.dev/icons?i=git,github&theme=dark"
+  alt="Git e GitHub"
+/>
 
 <br><br>
 
-**Data Analytics & Business Intelligence**
+<strong>Agentes & Modelos de Inteligência Artificial</strong>
+<p>Claude · ChatGPT</p>
 
-<img src="https://img.shields.io/badge/Pandas-0D0D0D?style=for-the-badge&logo=pandas&logoColor=150458" />
-<img src="https://img.shields.io/badge/Streamlit-0D0D0D?style=for-the-badge&logo=streamlit&logoColor=FF4B4B" />
+<img
+  src="https://img.shields.io/badge/Claude-0D0D0D?style=for-the-badge&logo=anthropic&logoColor=D97757"
+  alt="Claude"
+  height="48"
+/>
+<img
+  src="https://img.shields.io/badge/ChatGPT-0D0D0D?style=for-the-badge&logo=openai&logoColor=FFFFFF"
+  alt="ChatGPT"
+  height="48"
+/>
 
 <br><br>
 
-**Infraestrutura**
+<strong>Agentes de desenvolvimento com IA</strong>
+<p>Claude Code · Codex</p>
 
-<img src="https://skillicons.dev/icons?i=docker&theme=dark" />
+<img
+  src="https://img.shields.io/badge/Claude_Code-0D0D0D?style=for-the-badge&logo=anthropic&logoColor=D97757"
+  alt="Claude Code"
+  height="48"
+/>
+<img
+  src="https://img.shields.io/badge/Codex-0D0D0D?style=for-the-badge&logo=openai&logoColor=FFFFFF"
+  alt="Codex"
+  height="48"
+/>
 
 <br><br>
 
-**Conceitos & Tecnologias Emergentes**
+<strong>Frameworks & Desenvolvimento com IA</strong>
+<p>LangChain · FastAPI</p>
 
-<img src="https://img.shields.io/badge/💬_Prompt_Engineering-0D0D0D?style=for-the-badge" />
-<img src="https://img.shields.io/badge/✨_IA_Generativa-0D0D0D?style=for-the-badge" />
-<img src="https://img.shields.io/badge/🧠_Machine_Learning-0D0D0D?style=for-the-badge" />
-<img src="https://img.shields.io/badge/🧩_LLMs-0D0D0D?style=for-the-badge" />
-<img src="https://img.shields.io/badge/⚙️_Automação_Inteligente-0D0D0D?style=for-the-badge" />
+<img
+  src="https://img.shields.io/badge/LangChain-0D0D0D?style=for-the-badge&logo=langchain&logoColor=1C8D73"
+  alt="LangChain"
+/>
+<img
+  src="https://img.shields.io/badge/FastAPI-0D0D0D?style=for-the-badge&logo=fastapi&logoColor=009688"
+  alt="FastAPI"
+/>
+
+<br><br>
+
+<strong>Automação & Integração</strong>
+<p>n8n</p>
+
+<img
+  src="https://img.shields.io/badge/n8n-0D0D0D?style=for-the-badge&logo=n8n&logoColor=EA4B71"
+  alt="n8n"
+/>
+
+<br><br>
+
+<strong>Data Analytics & Business Intelligence</strong>
+<p>Pandas · Streamlit</p>
+
+<img
+  src="https://img.shields.io/badge/Pandas-0D0D0D?style=for-the-badge&logo=pandas&logoColor=150458"
+  alt="Pandas"
+/>
+<img
+  src="https://img.shields.io/badge/Streamlit-0D0D0D?style=for-the-badge&logo=streamlit&logoColor=FF4B4B"
+  alt="Streamlit"
+/>
+
+<br><br>
+
+<strong>Infraestrutura</strong>
+<p>Docker</p>
+
+<img
+  src="https://skillicons.dev/icons?i=docker&theme=dark"
+  alt="Docker"
+/>
+
+<br><br>
+
+<strong>Conceitos & Tecnologias Emergentes</strong>
+
+<img
+  src="https://img.shields.io/badge/💬_Prompt_Engineering-0D0D0D?style=for-the-badge"
+  alt="Engenharia de prompts — Prompt Engineering"
+/>
+<img
+  src="https://img.shields.io/badge/✨_IA_Generativa-0D0D0D?style=for-the-badge"
+  alt="Inteligência artificial generativa"
+/>
+<img
+  src="https://img.shields.io/badge/🧠_Machine_Learning-0D0D0D?style=for-the-badge"
+  alt="Aprendizado de máquina — Machine Learning"
+/>
+<img
+  src="https://img.shields.io/badge/🧩_LLMs-0D0D0D?style=for-the-badge"
+  alt="Grandes modelos de linguagem — LLMs"
+/>
+<img
+  src="https://img.shields.io/badge/⚙️_Automação_Inteligente-0D0D0D?style=for-the-badge"
+  alt="Automação inteligente"
+/>
 
 </div>
 
